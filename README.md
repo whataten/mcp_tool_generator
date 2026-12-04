@@ -1,9 +1,13 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="우수상 — Self-Evolving MCP Platform · POSCODX '26 2H 전사 AX 해커톤" width="100%">
+</p>
+
 # MCP Tool Generator
 
 **기록된 브라우저 작업을 MCP tool로 만들어, LLM이 레거시 시스템을 직접 조작하게 합니다.**
 
-> 🏆 **POSCODX '26 2H 전사 AX 해커톤 — 공동 4위** · Team SEMP
-> *Self-Evolving MCP Platform*
+> 🏆 **POSCODX '26 2H 전사 AX 해커톤 — 우수상** · Team SEMP
+> 발표자료: [`Self-Evolving_MCP_Platform.html`](Self-Evolving_MCP_Platform.html)
 
 ---
 
@@ -173,4 +177,4 @@ server.py              조립 + MCP stdio 서버 기동
 
 ---
 
-<sub>POSCODX '26 2H 전사 AX 해커톤 출품작 · Team SEMP</sub>
+<sub>POSCODX '26 2H 전사 AX 해커톤 우수상 · Team SEMP</sub>
